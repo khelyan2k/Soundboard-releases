@@ -1,145 +1,176 @@
-# Soundboard
+<p align="center">
+  <img src="docs/logo.png" width="96" alt="Soundboard logo">
+</p>
 
-[Français](README.md) · **English**
+<h1 align="center">Soundboard</h1>
 
-Soundboard is a free Windows app that plays sounds into Discord, your games and any app that uses a microphone. Your voice, your PC audio and your sounds go out together through a virtual microphone, and you hear everything in your headphones.
+<p align="center">
+  <a href="README.md">Français</a> · <b>English</b>
+</p>
 
-**[⬇ Download the latest version](https://github.com/khelyan2k/Soundboard-releases/releases/latest)**
+<p align="center">
+  Play your sounds in Discord and in your games, change your voice and keep an eye on your mic, without leaving the game.<br>
+  Free and lightweight, for Windows 10 and 11.
+</p>
 
-> The app itself is in French for now. This guide uses the French names of buttons and pages, with their meaning in brackets.
+<p align="center">
+  <a href="https://github.com/khelyan2k/Soundboard-releases/releases/latest"><b>Download the latest version</b></a>
+</p>
+
+<p align="center">
+  <img src="docs/en-playing.gif" alt="Several sounds playing, with their progress" width="900">
+</p>
 
 ---
 
 ## Contents
 
-- [Requirements](#requirements)
+- [Why Soundboard](#why-soundboard)
 - [Installation](#installation)
-- [Setting up Discord (or a game)](#setting-up-discord-or-a-game)
+- [Set up Discord (or a game)](#set-up-discord-or-a-game)
 - [Features](#features)
 - [Updates](#updates)
 - [Uninstalling](#uninstalling)
 - [FAQ](#faq)
 - [Privacy](#privacy)
 
-## Requirements
+## Why Soundboard
 
-- Windows 10 (version 2004 or later) or Windows 11, 64-bit.
-- **VB-CABLE**, the free virtual microphone by VB-Audio. No need to look for it: Soundboard offers to install it for you on first launch.
+- **Your sounds, your voice and your PC sound in a single mic.** Discord and your games get everything at once, and you hear it all in your headphones.
+- **Built for gaming.** Shortcuts that work in-game, an on-screen overlay, and real-time audio priority: no mic dropouts, even in demanding games.
+- **Lightweight.** One small program, no hidden browser, and nothing is drawn while the window is minimized.
+- **Easy to set up.** The virtual mic installs in one click and is automatically named **Soundboard MIC**.
+- **In English and French**, your choice.
 
 ## Installation
 
-1. Open the [releases page](https://github.com/khelyan2k/Soundboard-releases/releases/latest) and download `Soundboard_X.Y.Z_x64-setup.exe` (under **Assets**).
-2. Run it. Windows may show "Windows protected your PC": that's normal for a small app without a paid certificate yet. Click **More info**, then **Run anyway**.
-3. Follow the installer. It doesn't need administrator rights and creates Desktop and Start menu shortcuts.
-4. On first launch, if VB-CABLE isn't there yet, a banner offers **Installer VB-CABLE** (install VB-CABLE):
-   - Soundboard downloads the official pack from vb-audio.com and Windows checks its signature;
-   - Windows asks for administrator permission (it's an audio driver);
-   - in VB-Audio's window, click **Install Driver**;
-   - restart your PC if VB-Audio asks you to.
-5. You're set. The virtual microphone shows up in Windows as **Soundboard MIC**.
+**You need** Windows 10 (version 2004 or later) or Windows 11, 64-bit.
 
-## Setting up Discord (or a game)
+1. Open the [releases page](https://github.com/khelyan2k/Soundboard-releases/releases/latest) and download `Soundboard_X.Y.Z_x64-setup.exe` (under **Assets**).
+2. Run it. If Windows shows "Windows protected your PC", that is normal for a small app without a paid certificate: click **More info**, then **Run anyway**.
+3. Pick your language and follow the installer. It needs no administrator rights and creates shortcuts on the desktop and in the Start menu.
+4. On first launch, if the virtual mic is not there yet, Soundboard offers to install it:
+   - it downloads VB-CABLE, the free virtual audio cable by [VB-Audio](https://vb-audio.com/Cable/), from its official website, and Windows checks its signature;
+   - Windows asks for administrator permission (it is an audio driver);
+   - in the window that opens, click **Install Driver**, then restart the PC if asked.
+5. You're done. The virtual mic shows up everywhere as **Soundboard MIC**.
+
+## Set up Discord (or a game)
+
+<img src="docs/en-help.png" alt="Five-step Discord help inside the app" width="900">
 
 1. In Discord: **User Settings** → **Voice & Video**.
-2. **Input Device**: pick **Soundboard MIC (VB-Audio Virtual Cable)**.
-3. Keep your usual headphones as **Output Device**.
-4. In Soundboard, open **Mixage** (mixer) → **Ton micro** (your mic) and pick your real microphone: your voice goes through Soundboard along with the sounds.
+2. **Input device**: choose **Soundboard MIC**.
+3. Keep your usual headphones as the **Output device**.
+4. Turn off Discord's **noise suppression**, **echo cancellation** and **automatic gain control**: they mistake music and effects for noise. Soundboard has its own noise reduction, which only applies to your voice and leaves the sounds untouched.
+5. To talk with a key, use Soundboard's **push to talk** instead of Discord's (Discord's would also cut the sounds).
 
-Same idea for a game or any other app: pick **Soundboard MIC** as the microphone.
-
-> If Discord cuts or garbles the sounds, turn off its **Noise Suppression** (Krisp) and, if needed, its **Echo Cancellation**: they take music and effects for background noise.
+Same idea for a game or any other app: pick **Soundboard MIC** as the microphone. The **Discord help** button in the **Mixer** page shows these steps again.
 
 ## Features
 
-The app has five pages: **Sons** (sounds), **Mixage** (mixer), **Paramètres** (settings), **Nouveautés** (what's new) and **À propos** (about).
+The app has six pages: **Sounds**, **Mixer**, **Voice**, **Settings**, **What's new** and **About**.
 
 ### Your sounds
 
-- Import sounds with the **Importer** button or by dropping them on the window: MP3, WAV, OGG, FLAC, M4A/AAC and AIFF, as many as you want.
-- Sort them into categories with your own colors, and find them with the search box.
-- Each sound has its own volume (up to 200%), on top of the master volume.
-- Several sounds can play at once. When you click a sound that's already playing, you choose whether it restarts, layers on top or stops.
-- **Esc** stops everything.
+<img src="docs/en-sounds.png" alt="The Sounds page with its categories" width="900">
 
-### Player
+- Import sounds with **Import** or by dropping them into the window: MP3, WAV, OGG, FLAC, M4A/AAC, AIFF, as many as you like.
+- Sort them into colored categories (arrows show up when there are many) and find them with search.
+- Each sound has its own volume (up to 200%), speed and shortcut.
+- Several sounds can play at once. When you click a sound that is already playing, you choose whether it restarts, overlaps or stops.
+- Right-click a sound or a category to edit it. **Esc** stops everything.
 
-- Pause and resume where you left off, and a position bar to jump around in the sound.
-- Speed from ×0.5 to ×2, adjustable while playing.
-- Your choice: the voice keeps its pitch, or gets higher when sped up (and lower when slowed down), like a record.
-- Each sound can have its own default speed.
+### The player
 
-### Your microphone
+- Pause and resume, and a position bar to seek in the sound.
+- Speed from ×0.5 to ×2 while playing, keeping the voice pitch or not.
 
-- Your real mic is mixed with the sounds: Discord gets your voice and the sounds at the same time, with no extra Windows setup.
-- Volume, mute button, and a hotkey to mute or unmute.
-- **Push-to-talk** on the key of your choice. Sounds always go through.
-- Adjustable **noise gate** with a level meter, to cut keyboard and fan noise when you're not talking.
+### Voice changer
 
-### PC audio
+<img src="docs/en-voice.gif" alt="Picking a voice: high, chipmunk, deep, monster, robot, radio, echo" width="900">
 
-- Send **all of your PC's audio** into the virtual mic, like a stream: music, videos, games.
-- Or **only the apps you pick**, among every app that's open. An advanced picker also lets you grab a background program.
-- Optional **echo guard**: Discord, plus any apps you add to the list, are left out so people in the call don't hear themselves.
-- Separate volume, so music doesn't drown out your voice.
+- Nine voices: **Normal**, **High**, **Chipmunk**, **Deep**, **Monster**, **Robot**, **Radio**, **Echo**, or **Custom** with the pitch you want (from −12 to +12 semitones).
+- The effect is applied live to the voice you send to Discord and games, not to the soundboard sounds.
+- Turn on **Hear myself** to listen to your changed voice in your headphones.
 
-### Mixer
+### In-game overlay
 
-- One channel strip per source (sounds, mic, PC audio) and per output, with live level meters.
-- Two outputs, each with its own volume and on/off switch: the **virtual mic** (what Discord hears) and the **headphone monitor** (what you hear).
-- In your headphones you can also hear your voice and PC audio: exactly what Discord gets, or all of your PC's audio.
+<img src="docs/en-overlay.gif" alt="Overlay: mic state and playing sounds, on top of the screen" width="720">
+
+- **Mic overlay**: one glance tells you whether your mic is muted. It can show up only while you are muted.
+- **Playing sounds overlay**: the sounds that are playing, with their progress.
+- Turn each one on separately, pick their size and opacity, and place them anywhere with **Move**.
+- Your clicks go through them, and the overlay never takes focus away from the game.
+- Shown over games in **windowed** or **borderless fullscreen** mode (not exclusive fullscreen).
+
+### Your mic
+
+<img src="docs/en-mic.png" alt="Mic settings: noise reduction and noise gate" width="900">
+
+- Your real mic is mixed with the sounds: Discord gets your voice and the sounds together.
+- **Noise reduction**: removes hiss, keyboard and fan noise, like in OBS.
+- Adjustable **noise gate** with a level meter, to mute the mic below a set level.
+- **Push to talk** or **always on**, a mute/unmute shortcut (the same key can do both), and a short beep in your headphones when you mute or unmute, like in Discord.
+
+### PC sound
+
+- Send **all of your PC sound** to the virtual mic, like for a stream, or **only the apps you pick**.
+- **Echo guard**: Discord and the apps on your list are left out, so people in the call do not hear themselves.
+
+### The mixer
+
+<img src="docs/en-mixer.png" alt="The mixer: sources and outputs" width="900">
+
+- One line per source (sounds, mic, PC sound) with its level meter, and one card per output: the **virtual mic** (what Discord hears) and the **headphones** (what you hear).
 - A **limiter** on each output: no clipping, even with the volume pushed up.
-- **Mix profiles** ("Game", "Stream"…) you can switch with one click or a hotkey.
+- **Mix profiles** ("Gaming", "Stream"…) applied in one click or with a shortcut.
 
-### Hotkeys
+### Shortcuts
 
-- One hotkey per sound, one to stop everything, and more for the mic and profiles.
-- Single keys, Ctrl/Alt/Shift combinations, numpad, F13 to F24, side mouse buttons and the mouse wheel.
-- They work in-game without blocking the key in the game.
+- One shortcut per sound, one to stop everything, and more for the mic and the profiles.
+- Single keys, combinations with Ctrl, Alt or Shift, numeric keypad, F13 to F24, side mouse buttons and mouse wheel.
+- They work in-game, without blocking the key in the game.
 
-### Everyday use
+### Every day
 
-- Closing the window doesn't quit the app: it stays next to the clock, with a menu to stop everything, turn hotkeys off or quit.
-- Option to start Soundboard with Windows, minimized.
-- The virtual mic is renamed **Soundboard MIC** automatically, and the useless "CABLE In 16ch" device is hidden.
-- Adjustable interface size (100% by default) or automatic based on your screen.
-- The **Nouveautés** page lists what changed in each version.
+- Closing the window does not quit: the app stays near the clock, with a menu to stop everything, turn shortcuts off or quit.
+- Starts with Windows, minimized if you want.
+- Language (English or French) and interface size of your choice.
+- The **What's new** page lists what changes in each version.
 
 ## Updates
 
-Soundboard checks for updates on launch and then every 6 hours. When a new version is out, a banner offers it: one click and it installs itself. You can also check manually in **À propos**.
+Soundboard checks for updates at startup and then every 6 hours. When a new version is out, a banner offers it: one click and it installs by itself. Your sounds, categories and settings are kept.
 
-Your sounds, categories and settings are kept. Every update is signed: the app refuses any file that doesn't come from this repository.
+Every update is signed: the app refuses any file that does not come from this repository.
 
 ## Uninstalling
 
 1. **Windows Settings** → **Apps** → **Installed apps** → **Soundboard** → **Uninstall**.
-2. Tick the option to delete the app data if you also want to erase your sounds and settings.
-3. A window offers to **remove VB-CABLE** too. Windows asks for administrator permission, and a restart may be needed for it to disappear completely. Answer **No** if another app uses it.
+2. Check **Delete the application data** if you also want to erase your sounds and settings.
+3. A window offers to **remove VB-CABLE** too. Answer **No** if another app uses it.
 
 ## FAQ
 
-**My friends can't hear the sounds.**
-Make sure Discord uses **Soundboard MIC** as its input device, and that the **virtual mic** switch is on in **Mixage**. Also turn off Discord's noise suppression.
+**My friends cannot hear the sounds.**
+Check that Discord uses **Soundboard MIC** as its input device and that the **virtual mic** is on in the **Mixer**. Also turn off Discord's noise suppression.
 
-**I can't hear the sounds in my headphones.**
-In **Mixage**, turn on the **headphone monitor** and check the selected device.
+**I cannot hear the sounds in my headphones.**
+In the **Mixer**, turn the **headphones** on and check the selected device.
 
-**The app says VB-CABLE isn't installed.**
-Start the installation from the banner, click **Install Driver** in VB-Audio's window, then restart your PC if asked.
+**My changed voice does not come through.**
+The voice changer works on your mic: turn on **Use my mic** in the mic settings, in the **Mixer**.
 
-**People in the call hear themselves when I send PC audio.**
-Turn on the **echo guard** in the **Son du PC** (PC audio) card, or only send the apps you pick.
+**I cannot see the overlay in my game.**
+Switch the game to **borderless fullscreen** (or windowed): Windows shows nothing on top of a game in exclusive fullscreen.
 
-**A hotkey doesn't work in a game.**
-Check that the game or another app isn't already using it. If the game runs as administrator, Windows keeps normal apps from seeing its keys: run Soundboard as administrator too.
+**A shortcut does not work in a game.**
+Check that the game does not already use it. If the game runs as administrator, run Soundboard as administrator too.
 
 **Windows blocked the installer.**
-That's SmartScreen: **More info** → **Run anyway**.
+That is the SmartScreen filter: **More info** → **Run anyway**.
 
 ## Privacy
 
-Soundboard runs entirely on your PC. It collects nothing, has no account, and sends your sounds and voice nowhere but the virtual mic. It only goes online to check for updates on this repository and, when you ask, to download VB-CABLE from vb-audio.com.
-
----
-
-VB-CABLE is made by VB-Audio Software (donationware) and downloaded from [their official website](https://vb-audio.com/Cable/). Soundboard is not affiliated with VB-Audio or Discord.
+Soundboard runs entirely on your PC. It collects nothing, has no account, and sends your sounds and voice nowhere but the virtual mic. It only goes online to check for updates on this repository and, if you ask for it, to download VB-CABLE from vb-audio.com.
